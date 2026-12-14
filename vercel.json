@@ -3,6 +3,56 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/en/biography",
+      "destination": "/en/profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/biography/",
+      "destination": "/en/profile.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/legal-notice",
+      "destination": "/en/legal.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/legal-notice/",
+      "destination": "/en/legal.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/knowledge/history-stuntman",
+      "destination": "/en/history.html",
+      "permanent": true
+    },
+    {
+      "source": "/en/knowledge/history-stuntman/",
+      "destination": "/en/history.html",
+      "permanent": true
+    },
+    {
+      "source": "/wissen/geschichte-artistik",
+      "destination": "/geschichte.html",
+      "permanent": true
+    },
+    {
+      "source": "/wissen/geschichte-artistik/",
+      "destination": "/geschichte.html",
+      "permanent": true
+    },
+    {
+      "source": "/wissen/geschichte-stuntman",
+      "destination": "/geschichte.html",
+      "permanent": true
+    },
+    {
+      "source": "/wissen/geschichte-stuntman/",
+      "destination": "/geschichte.html",
+      "permanent": true
+    },
+    {
       "source": "/index.html",
       "destination": "/",
       "permanent": true
