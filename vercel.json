@@ -3,6 +3,11 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/en/stunt.htm",
+      "destination": "/en/services.html",
+      "permanent": true
+    },
+    {
       "source": "/en/biography",
       "destination": "/en/profile.html",
       "permanent": true
